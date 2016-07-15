@@ -36,8 +36,8 @@ Welcome to the my_demo wiki!
 
 ---------------------
 
-### 代码终于写完了,第一次运行
-![代码终于写完了,第一次运行](http://ww3.sinaimg.cn/bmiddle/62428b2bgw1el3xgfahppg204602zty5.gif)
+### 领导叫我去接手一个遗留系统
+![领导叫我去接手一个遗留系统](http://ww3.sinaimg.cn/bmiddle/62428b2bgw1el3xgfahppg204602zty5.gif)
 
 
 ---------------------
