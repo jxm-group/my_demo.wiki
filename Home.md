@@ -43,4 +43,4 @@ Welcome to the my_demo wiki!
 ---------------------
 
 ### 代码终于写完了,第一次运行
-![代码终于写完了,第一次运行](http://ww3.sinaimg.cn/bmiddle/62428b2bgw1el3xgfahppg204602zty5.gif)
+![代码终于写完了,第一次运行](http://ww1.sinaimg.cn/mw690/7cc829d3jw1e2rnvwdzcmg.gif)
