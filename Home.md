@@ -29,7 +29,15 @@ Welcome to the my_demo wiki!
 ### "科学”和“工程”之间的差异
 !["科学”和“工程”之间的差异](http://ww1.sinaimg.cn/mw690/7cc829d3jw1e2rnvwdzcmg.gif)
 ### 外包的真相
+
+
 ![外包的真相](http://ww1.sinaimg.cn/mw690/7cc829d3jw1ecestjm4ewj20c51vp788.jpg)
+
+
+---------------------
+
+### 代码终于写完了,第一次运行
+![代码终于写完了,第一次运行](http://ww3.sinaimg.cn/bmiddle/62428b2bgw1el3xgfahppg204602zty5.gif)
 
 
 ---------------------
