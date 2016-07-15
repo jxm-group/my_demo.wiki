@@ -11,3 +11,9 @@ Welcome to the my_demo wiki!
 
 ###  代码写好了，咱们来测试吧
 ![代码写好了，咱们来测试吧](http://ww1.sinaimg.cn/mw690/7cc829d3gw1f4jobustfwg20b308ce81.gif)
+
+
+-------------------
+
+### 史上最牛叉的程序员！
+![史上最牛叉的程序员](http://ww1.sinaimg.cn/large/7cc829d3jw1f4jojc0zvbj20ga0aemy6.jpg)
