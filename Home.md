@@ -1,6 +1,11 @@
 Welcome to the my_demo wiki!
 
 
-### 程序员眼中的部分用户
+### 程序员眼中的（部分）用户
 
 ![程序员眼中的部分用户](http://ww4.sinaimg.cn/mw690/7cc829d3gw1f4joc9czg3g20b406945x.gif)
+
+
+
+###  代码写好了，咱们来测试吧
+![代码写好了，咱们来测试吧](http://ww1.sinaimg.cn/mw690/7cc829d3gw1f4jobustfwg20b308ce81.gif)
