@@ -26,8 +26,6 @@ Welcome to the my_demo wiki!
 
 ----------------------------
 
-### "科学”和“工程”之间的差异
-!["科学”和“工程”之间的差异](http://ww1.sinaimg.cn/mw690/7cc829d3jw1e2rnvwdzcmg.gif)
 ### 外包的真相
 
 
@@ -44,3 +42,6 @@ Welcome to the my_demo wiki!
 
 ### 代码终于写完了,第一次运行
 ![代码终于写完了,第一次运行](http://ww1.sinaimg.cn/mw690/7cc829d3jw1e2rnvwdzcmg.gif)
+
+
+----------------------------
