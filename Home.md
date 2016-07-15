@@ -25,3 +25,7 @@ Welcome to the my_demo wiki!
 
 
 ----------------------------
+
+
+### 外包的真相
+![外包的真相](http://ww1.sinaimg.cn/mw690/7cc829d3jw1ecestjm4ewj20c51vp788.jpg)
