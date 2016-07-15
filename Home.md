@@ -17,3 +17,11 @@ Welcome to the my_demo wiki!
 
 ### 史上最牛叉的程序员！
 ![史上最牛叉的程序员](http://ww1.sinaimg.cn/large/7cc829d3jw1f4jojc0zvbj20ga0aemy6.jpg)
+
+----------------------------
+
+### "科学”和“工程”之间的差异
+!["科学”和“工程”之间的差异](http://ww3.sinaimg.cn/mw690/7cc829d3jw1ei8kfrxrb4j208v0h0gmf.jpg)
+
+
+----------------------------
