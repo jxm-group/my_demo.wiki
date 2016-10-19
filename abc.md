@@ -3,6 +3,8 @@
  
  * [pyqt 在 linux 系统，界面显示，文字乱码问题解决](font?parent=Qt)  
  * [pyqt 在 linux 系统，界面显示，文字乱码问题解决](Qt/font.md)  
+[pyqt 在 linux 系统，界面显示，文字乱码问题解决](/Qt/font)  
+
 
 ----
 ![lufei](images/lufei.jpg)
