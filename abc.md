@@ -5,7 +5,7 @@
  * [pyqt 在 linux 系统，界面显示，文字乱码问题解决](Qt/font.md)  
 
 -----
-[pyqt 在 linux 系统，界面显示，文字乱码问题解决2](font2?parent=test?parent=Qtddd)  
+[pyqt 在 linux 系统，界面显示，文字乱码问题解决2](font2?parent=testsss)  
 
 
 -----
